@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Carrot",
+    "price": 9.99,
+    "description": "Carrot product"
+  },
+  {
+    "id": 2,
+    "name": "Tomato",
+    "price": 19.99,
+    "description": "Tomato product"
+  },
+  {
+    "id": 3,
+    "name": "cucumber",
+    "price": 45,
+    "description": ""
+  }
+]
